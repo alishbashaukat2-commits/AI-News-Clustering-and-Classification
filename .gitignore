@@ -12,6 +12,7 @@ __pycache__/
 
 # Large datasets
 *.csv
+!sample csv/files/*.csv
 *.npy
 
 # Allow small useful CSV results
