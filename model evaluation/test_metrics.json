@@ -1,0 +1,14 @@
+{
+    "model": "DistilBERT",
+    "best_epoch": 3,
+    "test_articles": 7500,
+    "number_of_classes": 15,
+    "test_loss": 0.41312033711595736,
+    "accuracy": 0.8730666666666667,
+    "macro_precision": 0.8757507460617174,
+    "macro_recall": 0.8758193243539818,
+    "macro_f1": 0.8754340383235338,
+    "weighted_precision": 0.8731704991482172,
+    "weighted_recall": 0.8730666666666667,
+    "weighted_f1": 0.8727392050130974
+}

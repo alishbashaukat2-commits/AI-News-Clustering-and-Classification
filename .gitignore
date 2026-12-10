@@ -1,0 +1,37 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets
+*.csv
+*.npy
+
+# Allow small useful CSV results
+!clustering/cluster_names.csv
+!model evaluation/confusion_matrix.csv
+
+# Large trained model files
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+# Keep important project results
+!model training/training_history.csv
+!clustering/cluster_names.csv
+!model evaluation/confusion_matrix.csv

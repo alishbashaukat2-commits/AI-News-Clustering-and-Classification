@@ -1,0 +1,36 @@
+{
+    "label2id": {
+        "Apple Business, Market & Regulatory News": 0,
+        "Apple Devices, Mac Apps & Ecosystem": 1,
+        "Apple Ecosystem, Wearables & Smart Devices": 2,
+        "Apple Software & Operating System Updates": 3,
+        "Artificial Intelligence & AI Companies": 4,
+        "Consumer Technology & Hardware": 5,
+        "Cybersecurity, Privacy & Technology Regulation": 6,
+        "Digital Platforms, Apps & Social Media": 7,
+        "Google, Android & AI Products": 8,
+        "Smartphones & Mobile Devices": 9,
+        "Startup Events & Tech Conferences": 10,
+        "Startup Funding, Investment & Valuations": 11,
+        "Streaming, Entertainment & Gaming": 12,
+        "Technology Deals, Pricing & Subscriptions": 13,
+        "Technology Industry & Company Developments": 14
+    },
+    "id2label": {
+        "0": "Apple Business, Market & Regulatory News",
+        "1": "Apple Devices, Mac Apps & Ecosystem",
+        "2": "Apple Ecosystem, Wearables & Smart Devices",
+        "3": "Apple Software & Operating System Updates",
+        "4": "Artificial Intelligence & AI Companies",
+        "5": "Consumer Technology & Hardware",
+        "6": "Cybersecurity, Privacy & Technology Regulation",
+        "7": "Digital Platforms, Apps & Social Media",
+        "8": "Google, Android & AI Products",
+        "9": "Smartphones & Mobile Devices",
+        "10": "Startup Events & Tech Conferences",
+        "11": "Startup Funding, Investment & Valuations",
+        "12": "Streaming, Entertainment & Gaming",
+        "13": "Technology Deals, Pricing & Subscriptions",
+        "14": "Technology Industry & Company Developments"
+    }
+}

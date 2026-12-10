@@ -1,0 +1,21 @@
+                                                precision    recall  f1-score   support
+
+      Apple Business, Market & Regulatory News     0.8540    0.8270    0.8403       474
+           Apple Devices, Mac Apps & Ecosystem     0.8943    0.8594    0.8765       512
+    Apple Ecosystem, Wearables & Smart Devices     0.8489    0.8223    0.8354       287
+     Apple Software & Operating System Updates     0.8761    0.9317    0.9031       410
+        Artificial Intelligence & AI Companies     0.8777    0.9009    0.8891       868
+                Consumer Technology & Hardware     0.8508    0.8687    0.8596       571
+Cybersecurity, Privacy & Technology Regulation     0.9096    0.8718    0.8903       554
+        Digital Platforms, Apps & Social Media     0.8548    0.8081    0.8308       641
+                 Google, Android & AI Products     0.8312    0.8814    0.8556       447
+                  Smartphones & Mobile Devices     0.8753    0.9141    0.8943       361
+             Startup Events & Tech Conferences     0.9130    0.8936    0.9032       141
+      Startup Funding, Investment & Valuations     0.8772    0.9215    0.8988       752
+             Streaming, Entertainment & Gaming     0.8984    0.9013    0.8998       304
+     Technology Deals, Pricing & Subscriptions     0.9125    0.9149    0.9137       376
+    Technology Industry & Company Developments     0.8624    0.8204    0.8409       802
+
+                                      accuracy                         0.8731      7500
+                                     macro avg     0.8758    0.8758    0.8754      7500
+                                  weighted avg     0.8732    0.8731    0.8727      7500

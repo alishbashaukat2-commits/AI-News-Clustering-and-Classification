@@ -1,0 +1,88 @@
+========== DATA CLEANING REPORT ==========
+Rows at start: 70000
+Columns: ['title', 'author', 'published', 'updated', 'summary', 'categories', 'link', 'guid', 'source', 'feed_url']
+
+--- Missing values BEFORE cleaning ---
+title       : 0
+author      : 0
+published   : 0
+updated     : 0
+summary     : 1
+categories  : 8029
+link        : 0
+guid        : 0
+source      : 0
+feed_url    : 0
+
+--- Source filtering ---
+Allowed sources:
+TechCrunch
+9to5Mac
+9to5Google
+Rows removed (unwanted sources): 18
+Unique sources after fixing names: 3
+
+Removed (no title or no link): 0
+Removed (same link): 0
+Removed (same title + same source): 89
+Removed (published date missing or wrong): 0
+Removed (date in future): 0
+Rows with empty or very short summary: 2
+  -> these rows were removed
+Author missing (filled with 'Unknown'): 0
+
+========== AFTER CLEANING ==========
+Rows at start : 70000
+Rows at end   : 69891
+Total removed : 109
+Date range    : 2010-07-01 20:53:55+00:00  to 2026-11-30 12:00:00+00:00
+
+--- Articles per source ---
+source
+TechCrunch    39919
+9to5Mac       23329
+9to5Google     6643
+
+--- FINAL SOURCE VERIFICATION ---
+Total unique sources: 3
+Expected sources: 3
+All required sources present: True
+
+--- Articles per year ---
+year
+2010        1
+2011     1335
+2012     2403
+2013     1764
+2014     1137
+2015     1204
+2022      470
+2023    15917
+2024    14008
+2025    16051
+2026    15601
+
+--- Top 10 authors ---
+author
+TC Video            8025
+Ryan Christoffel    3859
+Ben Lovejoy         3340
+Chance Miller       2885
+Ben Schoon          2582
+Marcus Mendes       2308
+Sarah Perez         2152
+Zac Hall            2117
+Kyle Wiggers        2046
+Ivan Mehta          1680
+
+--- Summary length (words) ---
+count    69891.0
+mean        44.9
+std         25.5
+min          4.0
+25%         24.0
+50%         45.0
+75%         55.0
+max        809.0
+
+Saved clean data in: articles_clean.csv

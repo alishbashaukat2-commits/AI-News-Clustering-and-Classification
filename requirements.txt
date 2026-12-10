@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+sentence-transformers
+umap-learn
+torch
+transformers
+jupyter
+ipykernel
+requests
+beautifulsoup4
+feedparser
